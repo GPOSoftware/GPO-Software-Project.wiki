@@ -1,5 +1,5 @@
 Il nostro nome è SnitchTeam e siamo un azienda che si occupa della realizzazione di progetti riguardanti software.
-(Masino Enrico,Rega Lorenzo,Sammy Giovara)
+(Masino Enrico,Rega Lorenzo,Samuele Giovara)
 
 **"O TI FORMI O TI FERMI"**
 
