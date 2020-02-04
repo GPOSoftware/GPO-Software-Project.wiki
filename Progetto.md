@@ -1,1 +1,29 @@
- L'azienda discografica  **TBT MUSIC**: ha contattato l’azienda **NoSnitch** per realizzare un’applicazione per i clienti in grado di ricercare i testi delle canzoni di diversi artisti. Tutte le informazioni dovranno essere memorizzate in un DataBase e il server risponderà se le informazioni ricercate sono presenti. 
+# Idea 
+L'azienda discografica  **TBT MUSIC**: ha contattato l’azienda **NoSnitch** per realizzare un’applicazione per i clienti in grado di ricercare i testi delle canzoni di diversi artisti. Tutte le informazioni dovranno essere memorizzate in un DataBase e il server risponderà se le informazioni ricercate sono presenti. 
+
+# Risultati Attesi
+Dato che non esiste alcuna applicazione in grado di ricercare i testi delle canzoni di diversi artisti, abbiamo deciso di accettare il progetto di TBT music.
+Il sistema dovrà essere semplice da aggiornare con nuove canzoni e artisti. E' importante che il sistema sia molto affidabile.
+
+# Attori Principali
+
+Project Manager - TUTTI i componenti della azienda SoftWare
+Cliente - Azienda TBT music
+sviluppatori - TUTTI i componenti della azienda SoftWare
+Autori Documentazione - TUTT i componenti della azienda SoftWare
+Utenti - Persone che ricercano canzoni, artisti e testi
+
+# Ambito
+
+Il vincolo principale per l'azienda cliente e' la qualita' del prodotto finale. Dovremmo ottenere un lavoro di qualita' quindi, sarà molto importante i test che verranno eseguiti.
+
+Inoltre dovra' essere dedicata particolare attenzione alla GUI che dovra' rendere le varie operazioni degli utenti del sistema semplice e intuitivo.
+
+Per non incorrere a insoddisfazioni dell'azienda cliente, verra' richiesta una approvazione della GUI.
+
+# Procedure di verifica dell'avanzamento dei lavori
+1. Proposta dell'azienda TBT MUSIC
+
+
+
+
