@@ -1,2 +1,1 @@
-Welcome to the GPO-Software-Project wiki!
-OLLARE OLLARE
+ L'azienda discografica  **TBT MUSIC**(Barberio, Tosetti,Tutino) ha contattato l’azienda **NoSnitch** per realizzare un’applicazione per i clienti in grado di ricercare i testi delle canzoni di diversi artisti. Tutte le informazioni dovranno essere memorizzate in un DataBase e il server risponderà se le informazioni ricercate sono presenti. 
