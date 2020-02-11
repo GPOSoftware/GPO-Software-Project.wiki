@@ -1,3 +1,17 @@
+## CHI SIAMO
+Il nostro nome è SnitchTeam e siamo un azienda che si occupa della realizzazione di progetti riguardanti software. 
+Composta da Masino Enrico,Rega Lorenzo,Samuele Giovara.
+
+**"O TI FORMI O TI FERMI"**
+
+Lo SnitchTeam nasce nell'Istituto G.Peano di Torino (TO) nell'ottobre del 2019. Il team è nato grazie al compito del nostro professore, assegnandoci lo sviluppo di un software richiesto da altre aziende. La scelta del nome è a carico di Samuele Giovara in omaggio a 6IX9INE (noto rapper americano).
+
+
+
+
+***
+
+
 Il progetto proposto avrà i seguenti attori:
 * **Azienda Cliente** ---> _**TBT MUSIC**_ Composta da: _Barberio, Tosetti,Tutino_
 * **Azienda Software** ---> Azienda **NoSnitch**
