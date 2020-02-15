@@ -1,6 +1,6 @@
 ## CHI SIAMO
 Il nostro nome è SnitchTeam e siamo un azienda che si occupa della realizzazione di progetti riguardanti software. 
-Composta da Masino Enrico,Rega Lorenzo,Samuele Giovara.
+Composta da Masino Enrico,Rega Lorenzo,Samuele Giovara e Guidetti Jacopo William.
 
 **"O TI FORMI O TI FERMI"**
 
