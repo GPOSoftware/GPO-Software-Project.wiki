@@ -7,6 +7,9 @@ Il sistema dovrà essere semplice da aggiornare con nuove canzoni e artisti. E' 
 
 # Obiettivi
 Creazione di un database
+Il cliente dopo aver scaricato l'applicazione deve scegliere le canzoni preferite in modo da filtrare le canzoni per gerere.
+L' interfaccia deve essere semplice da utilizzare.
+Dovremo realizzare il progetto senza sforare il budget e nei tempi prestabiliti.
 
 
 # Attori Principali
