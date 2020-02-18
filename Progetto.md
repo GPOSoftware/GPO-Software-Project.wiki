@@ -28,6 +28,14 @@ Inoltre dovra' essere dedicata particolare attenzione alla GUI che dovra' render
 
 Per non incorrere a insoddisfazioni dell'azienda cliente, verra' richiesta una approvazione della GUI.
 
+# Analisi dei rischi
+Durante l'avanzamento dei lavori potremmo riscontrare diversi problemi:
+
+1. Superamento budget
+2. Sforare i tempi prestabiliti
+3. Problemi relativi al salvataggio dei dati
+4. Malinteso con il cliente
+
 # Procedure di verifica dell'avanzamento dei lavori
 1. Proposta dell'azienda TBT MUSIC
 
