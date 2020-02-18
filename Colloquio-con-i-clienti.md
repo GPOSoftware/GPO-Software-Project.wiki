@@ -20,8 +20,6 @@ Azienda: **Quali sono i principali vincoli da rispettare(Costi e Tempistiche)?**
 Work in progress... 
 
 ### 21 \ 01 \2020  
-Argomento: domande dei clienti
-
 **Clienti: Avete riscontrato alcuni problemi nella organizzazione del progetto?**      
 Work in progress...
 
