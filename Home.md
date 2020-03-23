@@ -17,7 +17,7 @@ Il progetto proposto avrà i seguenti attori:
 * **Azienda Software** ---> _Azienda_ **NoSnitch**
 * **Utenti** ---> _Persone che cercano canzoni e artisti_
 * **Autori Documentazione** ---> _TUTTI i componenti della azienda SoftWare_
-* **Altri** ---> _Siti che ospiteranno il nostro progetto_
+* **Altri** ---> _Database che ospiteranno il nostro progetto_
 
 
 ***
