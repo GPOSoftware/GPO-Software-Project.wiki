@@ -51,6 +51,9 @@ Durante l'avanzamento dei lavori potremmo riscontrare diversi problemi:
 2. Sforare i tempi prestabiliti
 3. Problemi relativi al salvataggio dei dati
 4. Malinteso con il cliente
+5. Inesperienza team di sviluppo
+6. Disgrazie naturali (corona virus, terremoti, uragani e altre calamità)
+
 
 # Analisi dei costi
 Per il completamento di questo progetto saranno presenti vari costi tra manodopera e attrezzature utilizzate, quest'ultimi sono stati individuati in costi diretti e costi indiretti.
