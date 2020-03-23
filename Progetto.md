@@ -52,7 +52,7 @@ Durante l'avanzamento dei lavori potremmo riscontrare diversi problemi:
 3. Problemi relativi al salvataggio dei dati
 4. Malinteso con il cliente
 5. Inesperienza team di sviluppo
-6. Disgrazie naturali (corona virus, terremoti, uragani e altre calamità)
+6. Catastrofi naturali (corona virus, terremoti, uragani e altre calamità)
 
 
 # Analisi dei costi
