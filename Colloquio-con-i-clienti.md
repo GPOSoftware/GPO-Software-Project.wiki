@@ -22,7 +22,7 @@ Clienti: Lo scopo consiste nel creare un database che contenga titolo, autore, a
 
 Azienda: **Quali sono i principali vincoli da rispettare(Costi e Tempistiche)?**          
 
-Clienti: Non vorremmo andare oltre i 6000€ compresi imprevisti e vorremmo fosse realizzato in massimo 4 mesi.
+Clienti: Non vorremmo andare oltre i 7000€ compresi imprevisti e vorremmo fosse realizzato in massimo 4 mesi.
 
 ### ?? \ ??\2020  
 **Clienti: Avete riscontrato alcuni problemi nella organizzazione del progetto?**      
