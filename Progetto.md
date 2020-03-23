@@ -20,6 +20,17 @@ Creazione di un database.
 * Autori Documentazione - TUTTI i componenti della azienda SoftWare
 * Utenti - Persone che ricercano canzoni, artisti e testi
 
+
+## Analisi Risorse
+In totale saranno disponibili 4 persone, ogni persona (Giovara, Rega e la coppia Masino-Guidetti) avrà piu' ruoli durante il corso dello sviluppo.
+
+1. Tech Manager (Giovara)
+1. Project Manager (Rega)
+1. Leade Designer (Masino-Guidetti)
+1. 4x Sviluppatori codice/Manuali (Giovara, Rega, Masino e Guidetti)
+
+
+
 # Ambito
 
 Il vincolo principale per l'azienda cliente e' la qualita' del prodotto finale. Dovremmo ottenere un lavoro di qualita' quindi, sarà molto importante i test che verranno eseguiti.
