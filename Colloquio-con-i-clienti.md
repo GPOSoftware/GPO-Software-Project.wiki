@@ -18,7 +18,7 @@ Clienti: L'idea sarebbe quella di realizzare un database.
 
 Azienda: **Qual è lo scopo del progetto e per cosa intendete utilizzarlo?**                
 
-Clienti: Lo scopo consiste nel creare un database che contenga titolo, autore, anno e testo di alcune canzoni. Dovrà essere possibile ricercare una determinata canzone e risalirne al testo.
+Clienti: Lo scopo consiste nel creare un database che contenga titolo, autore, anno, genere e testo di alcune canzoni. Dovrà essere possibile ricercare una determinata canzone e risalirne al testo.
 
 Azienda: **Quali sono i principali vincoli da rispettare(Costi e Tempistiche)?**          
 
