@@ -36,6 +36,18 @@ Durante l'avanzamento dei lavori potremmo riscontrare diversi problemi:
 3. Problemi relativi al salvataggio dei dati
 4. Malinteso con il cliente
 
+# Analisi dei costi
+Per il completamento di questo progetto saranno presenti vari costi tra manodopera e attrezzature utilizzate, quest'ultimi sono stati individuati in costi diretti e costi indiretti.
+## Costi diretti
+- il costo della manodopera sarà di 24€ all'ora per 2h/gg
+- costo del pc 800€-1000€
+- la durata del progetto sarà di 90 giorni
+## Costi Indiretti
+- costo apparecchiature
+- durata progetto 3 mesi
+-costo del sito
+Dal costo della manodopera di tutti e quattro i membri per il tempo prestabilito, in aggiunta al costo delle apparecchiature ci aspettiamo un ricavo che si aggira intorno ai 6000€
+
 # Procedure di verifica dell'avanzamento dei lavori
 1. Proposta dell'azienda TBT MUSIC
 
