@@ -15,7 +15,9 @@ Lo SnitchTeam nasce nell'Istituto G.Peano di Torino (TO) nell'ottobre del 2019. 
 Il progetto proposto avrà i seguenti attori:
 * **Azienda Cliente** ---> _**TBT MUSIC**_ Composta da: _Barberio, Tosetti,Tutino_
 * **Azienda Software** ---> Azienda **NoSnitch**
-* **Utenti** ---> _Work in progres..._
+* **Utenti** ---> _Masino Enrico, Lorenzo Rega, Giovara Samuele, Guidetti Jacopo_
+* **Autori Documentazione** ---> TUTTI i componenti della azienda SoftWare
+* **Altri** ---> 
 
 
 ***
