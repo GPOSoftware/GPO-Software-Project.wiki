@@ -39,6 +39,9 @@ Inoltre dovra' essere dedicata particolare attenzione alla GUI che dovra' render
 
 Per non incorrere a insoddisfazioni dell'azienda cliente, verra' richiesta una approvazione della GUI.
 
+## WBS
+![1](https://user-images.githubusercontent.com/56298455/77311130-d721d380-6cff-11ea-99cd-03ad08f08485.PNG)
+
 # Analisi dei rischi
 Durante l'avanzamento dei lavori potremmo riscontrare diversi problemi:
 
