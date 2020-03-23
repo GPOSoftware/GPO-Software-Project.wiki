@@ -45,7 +45,8 @@ Per il completamento di questo progetto saranno presenti vari costi tra manodope
 ## Costi Indiretti
 - costo apparecchiature
 - durata progetto 3 mesi
--costo del sito
+- costo del sito
+
 Dal costo della manodopera di tutti e quattro i membri per il tempo prestabilito, in aggiunta al costo delle apparecchiature ci aspettiamo un ricavo che si aggira intorno ai 6000€
 
 # Procedure di verifica dell'avanzamento dei lavori
