@@ -25,6 +25,4 @@ Il progetto proposto avrà i seguenti attori:
 L'azienda discografica  **TBT MUSIC** ha contattato la nostra attuale ed efficiente azienda **NoSnitch**.
 L'azienda si assume il compito di realizzare un’applicazione per i clienti, in grado di ricercare i testi delle canzoni di diversi artisti. Tutte le informazioni dovranno essere memorizzate in un DataBase e il server risponderà se le informazioni ricercate sono presenti. 
 
-## WBS
-![1](https://user-images.githubusercontent.com/56298455/77311130-d721d380-6cff-11ea-99cd-03ad08f08485.PNG)
 
