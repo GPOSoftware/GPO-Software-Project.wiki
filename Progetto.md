@@ -2,9 +2,9 @@
 L'azienda discografica  **TBT MUSIC**: ha contattato l’azienda **NoSnitch** per realizzare un’applicazione per i clienti in grado di ricercare i testi delle canzoni di diversi artisti. Tutte le informazioni dovranno essere memorizzate in un DataBase e il server risponderà se le informazioni ricercate sono presenti. 
 
 # Risultati Attesi
-Dato che non esiste alcuna applicazione in grado di ricercare i testi delle canzoni di diversi artisti, abbiamo deciso di accettare il progetto di TBT music.
-Il sistema dovrà essere semplice da aggiornare con nuove canzoni e artisti, deve essere intuitivo da usare. E' importante che il sistema sia molto affidabile.
-Dovrà essere fornita una documentazione completa di tutte le funzionalita' (User Manual, Admin Manual, e il manuale per l'assistente di volo). Le istruzioni dovranno comprendere le modalita' di ricerca.
+Dato che non esiste alcuna applicazione in grado di ricercare i testi delle canzoni di diversi artisti, abbiamo deciso di accettare il progetto di TBT music.      
+Il sistema dovrà essere semplice da aggiornare con nuove canzoni e artisti, deve essere intuitivo da usare. E' importante che il sistema sia molto affidabile.       
+Dovrà essere fornita una documentazione completa di tutte le funzionalita' (User Manual, Admin Manual, e il manuale per l'assistente di volo). Le istruzioni dovranno comprendere le modalita' di ricerca.      
 Il sistema dovrà essere semplice da aggiornare con nuove canzoni e artisti. E' importante che il sistema sia molto affidabile.
 
 # Obiettivi
