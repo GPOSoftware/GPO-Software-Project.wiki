@@ -23,18 +23,6 @@ Creazione di un database.
 * Utenti - Persone che ricercano canzoni, artisti e testi
 
 
-## Analisi Risorse
-In totale saranno disponibili 4 persone, ogni persona (Giovara, Rega e la coppia Masino-Guidetti) avrà piu' ruoli durante il corso dello sviluppo.
-
-1. Tech Manager (Giovara)
-1. Project Manager (Rega)
-1. Leade Designer (Masino-Guidetti)
-1. 4x Sviluppatori codice/Manuali (Giovara, Rega, Masino e Guidetti)
-
-![raci](https://user-images.githubusercontent.com/56298455/77311684-dd647f80-6d00-11ea-9144-a8e69e002a1f.PNG)
-
-
-
 # Ambito
 
 Il vincolo principale per l'azienda cliente e' la qualita' del prodotto finale. Dovremmo ottenere un lavoro di qualita' quindi, sarà molto importante i test che verranno eseguiti.
@@ -45,6 +33,17 @@ Per non incorrere a insoddisfazioni dell'azienda cliente, verra' richiesta una a
 
 ## WBS
 ![1](https://user-images.githubusercontent.com/56298455/77311130-d721d380-6cff-11ea-99cd-03ad08f08485.PNG)
+
+## Analisi Risorse
+In totale saranno disponibili 4 persone, ogni persona (Giovara, Rega e la coppia Masino-Guidetti) avrà piu' ruoli durante il corso dello sviluppo.
+
+1. Tech Manager (Giovara)
+1. Project Manager (Rega)
+1. Leade Designer (Masino-Guidetti)
+1. 4x Sviluppatori codice/Manuali (Giovara, Rega, Masino e Guidetti)
+
+![raci](https://user-images.githubusercontent.com/56298455/77311684-dd647f80-6d00-11ea-9144-a8e69e002a1f.PNG)
+
 
 # Analisi dei rischi
 Durante l'avanzamento dei lavori potremmo riscontrare diversi problemi:
