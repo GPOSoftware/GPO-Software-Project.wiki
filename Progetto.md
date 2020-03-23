@@ -35,8 +35,7 @@ Per non incorrere a insoddisfazioni dell'azienda cliente, verra' richiesta una a
 ![1](https://user-images.githubusercontent.com/56298455/77311130-d721d380-6cff-11ea-99cd-03ad08f08485.PNG)
 
 # Procedure di verifica dell'avanzamento dei lavori
-1. Work in progress...
-
+-----
 
 ## Analisi Risorse
 In totale saranno disponibili 4 persone, ogni persona (Giovara, Rega e la coppia Masino-Guidetti) avrà piu' ruoli durante il corso dello sviluppo.
