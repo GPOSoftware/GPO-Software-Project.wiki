@@ -29,7 +29,7 @@ Il vincolo principale per l'azienda cliente e' la qualita' del prodotto finale. 
 
 Inoltre dovra' essere dedicata particolare attenzione alla GUI che dovra' rendere le varie operazioni degli utenti del sistema semplice e intuitivo.
 
-Per non incorrere a insoddisfazioni dell'azienda cliente, verra' richiesta una approvazione della GUI.
+Per non incorrere a insoddisfazioni dell'azienda cliente, verra' richiesta una approvazione della GUI, ogni qual volta questa viene aggiornata. Verrà mandata un anteprima via email e l'azienda potrà esprimere le sue opinioni grafiche.
 
 ## WBS
 ![1](https://user-images.githubusercontent.com/56298455/77311130-d721d380-6cff-11ea-99cd-03ad08f08485.PNG)
