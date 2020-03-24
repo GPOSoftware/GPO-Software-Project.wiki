@@ -9,12 +9,12 @@ Il sistema dovrà essere semplice da aggiornare con nuove canzoni e artisti. E' 
 
 # Obiettivi
 **Ricerca Canzone:**
-Sarà presente una sezione "Ricerca Canzone"
-Verranno inserite tutte le canzoni con quel titolo
-
+-Sarà presente una sezione "Ricerca Canzone"  
+-Verranno inserite tutte le canzoni con quel titolo      
+  
 **Ricerca Artista:**
-Sarà presente una sezione "Ricerca Artista"
-Verranno inserite tutte le canzoni di quell'artista
+-Sarà presente una sezione "Ricerca Artista"       
+-Verranno inserite tutte le canzoni di quell'artista       
 
 
 # Attori Principali
