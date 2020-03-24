@@ -48,12 +48,14 @@ In totale saranno disponibili 4 persone, ogni persona (Giovara, Rega e la coppia
 # Analisi dei rischi
 Durante l'avanzamento dei lavori potremmo riscontrare diversi problemi:
 
-1. Superamento budget
+1. Superamento budget causa spese impreviste
 2. Sforare i tempi prestabiliti
 3. Problemi relativi al salvataggio dei dati
 4. Malinteso con il cliente
 5. Inesperienza team di sviluppo
 6. Catastrofi naturali (corona virus, terremoti, uragani e altre calamità)
+8. Imprevisti tecnici (perdita di dati, errori..) 
+9. Problemi di salute (malattia sviluppatori)
 
 
 # Analisi dei costi
