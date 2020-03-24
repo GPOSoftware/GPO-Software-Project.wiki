@@ -8,6 +8,7 @@ Dovrà essere fornita una documentazione completa di tutte le funzionalita' (Use
 Il sistema dovrà essere semplice da aggiornare con nuove canzoni e artisti. E' importante che il sistema sia molto affidabile.
 
 # Obiettivi    
+Sarà presente un interfaccia dove si troveranno due ricerche:   
 **Ricerca Canzone:**    
 -Sarà presente una sezione "Ricerca Canzone"  
 -Verranno inserite tutte le canzoni con quel titolo      
