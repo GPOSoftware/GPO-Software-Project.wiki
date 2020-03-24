@@ -16,11 +16,11 @@ Creazione di un database.
 
 # Attori Principali
 
-* Project Manager - TUTTI i componenti della azienda SoftWare
-* Cliente - Azienda TBT music
-* Sviluppatori - TUTTI i componenti della azienda SoftWare
-* Autori Documentazione - TUTTI i componenti della azienda SoftWare
-* Utenti - Persone che ricercano canzoni, artisti e testi
+* **Project Manager** - Lorenzo Rega
+* **Cliente** - Azienda TBT music
+* **Sviluppatori** - TUTTI i componenti della azienda SoftWare
+* **Autori Documentazione** - TUTTI i componenti della azienda SoftWare
+* **Utenti** - Persone che ricercano canzoni, artisti e testi
 
 
 # Ambito
