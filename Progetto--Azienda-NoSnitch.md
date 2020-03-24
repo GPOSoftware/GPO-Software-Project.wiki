@@ -43,7 +43,8 @@ In totale saranno disponibili 4 persone, ogni persona (Giovara, Rega e la coppia
 1. Leade Designer (Masino-Guidetti)
 1. 4x Sviluppatori codice/Manuali (Giovara, Rega, Masino e Guidetti)
 
-![raci](https://user-images.githubusercontent.com/56298455/77311684-dd647f80-6d00-11ea-9144-a8e69e002a1f.PNG)
+![sas](https://user-images.githubusercontent.com/56298455/77414381-33006100-6dc1-11ea-9be3-d60e3cfa89dd.PNG)
+
 
 # Analisi dei rischi
 Durante l'avanzamento dei lavori potremmo riscontrare diversi problemi:
