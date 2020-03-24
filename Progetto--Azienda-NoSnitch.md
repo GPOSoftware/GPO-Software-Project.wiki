@@ -52,6 +52,8 @@ In totale saranno disponibili 4 persone, ogni persona (Giovara, Rega e la coppia
 ![sas](https://user-images.githubusercontent.com/56298455/77414381-33006100-6dc1-11ea-9be3-d60e3cfa89dd.PNG)
 
 
+![WhatsApp Image 2020-03-24 at 12 12 33](https://user-images.githubusercontent.com/56298455/77419570-f3d60e00-6dc8-11ea-8978-18b388ca6328.jpeg)
+
 # Analisi dei rischi
 Durante l'avanzamento dei lavori potremmo riscontrare diversi problemi:
 
@@ -81,6 +83,8 @@ Costi indiretti= (900x3)+500= 3200€
 TOTALE COSTO: 17280€+3200€= 20480€
 
 Dal costo della manodopera di tutti e quattro i membri per il tempo prestabilito, in aggiunta al costo delle apparecchiature ci aspettiamo un ricavo che si aggira intorno ai 21000€
+
+
 
 # Procedure di verifica dell'avanzamento dei lavori
 1. Proposta dell'azienda TBT MUSIC
