@@ -40,7 +40,9 @@ In totale saranno disponibili 4 persone, ogni persona (Giovara, Rega e la coppia
 
 1. Tech Manager (Giovara)
 1. Project Manager (Rega)
-1. Leade Designer (Masino-Guidetti)
+1. Leade Designer (Masino, Guidetti, Rega, Giovara)
+1. Documentation Developer: (Masino, Guidetti, Rega, Giovara)
+1. Tester: (Masino, Guidetti, Rega, Giovara)
 1. 4x Sviluppatori codice/Manuali (Giovara, Rega, Masino e Guidetti)
 
 ![sas](https://user-images.githubusercontent.com/56298455/77414381-33006100-6dc1-11ea-9be3-d60e3cfa89dd.PNG)
