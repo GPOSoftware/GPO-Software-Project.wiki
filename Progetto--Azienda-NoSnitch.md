@@ -93,6 +93,12 @@ Dal costo della manodopera di tutti e quattro i membri per il tempo prestabilito
 4. HLD Doc
 5. Definizione test di sistema
 6. Selezione del team
+7. LLD Doc
+8. Test Funzionali
+9. Test di sistema
+10. Dimostrazione al cliente
+11. Collaudo
+12. Consegna
 
 
 
