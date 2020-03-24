@@ -65,18 +65,18 @@ Durante l'avanzamento dei lavori potremmo riscontrare diversi problemi:
 Per il completamento di questo progetto saranno presenti vari costi tra manodopera e attrezzature utilizzate, quest'ultimi sono stati individuati in costi diretti e costi indiretti.
 ## Costi diretti
 - il costo della manodopera sarà di 24€ all'ora per 2h/gg
-- la durata del progetto sarà di 90 giorni
+- la durata del progetto sarà di 90 giorni      
 Costo diretto= 24x2x90giornix4membri= 17280€
 
 ## Costi Indiretti
 - costo del pc 900€ 
 - durata progetto 3 mesi
-- costo dei database 500€
-Costi indiretti= (900x3)+500= 3200€
+- costo dei database 500€       
+Costi indiretti= (900x3)+500= 3200€  
 
 TOTALE COSTO: 17280€+3200€= 20480€
 
-Dal costo della manodopera di tutti e quattro i membri per il tempo prestabilito, in aggiunta al costo delle apparecchiature ci aspettiamo un ricavo che si aggira intorno ai 6000€
+Dal costo della manodopera di tutti e quattro i membri per il tempo prestabilito, in aggiunta al costo delle apparecchiature ci aspettiamo un ricavo che si aggira intorno ai 21000€
 
 # Procedure di verifica dell'avanzamento dei lavori
 1. Proposta dell'azienda TBT MUSIC
