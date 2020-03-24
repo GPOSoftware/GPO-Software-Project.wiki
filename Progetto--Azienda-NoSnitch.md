@@ -7,12 +7,12 @@ Il sistema dovrà essere semplice da aggiornare con nuove canzoni e artisti, dev
 Dovrà essere fornita una documentazione completa di tutte le funzionalita' (User Manual, Admin Manual, e il manuale per l'assistente di volo). Le istruzioni dovranno comprendere le modalita' di ricerca.      
 Il sistema dovrà essere semplice da aggiornare con nuove canzoni e artisti. E' importante che il sistema sia molto affidabile.
 
-# Obiettivi
-**Ricerca Canzone:**
+# Obiettivi    
+**Ricerca Canzone:**    
 -Sarà presente una sezione "Ricerca Canzone"  
 -Verranno inserite tutte le canzoni con quel titolo      
   
-**Ricerca Artista:**
+**Ricerca Artista:**     
 -Sarà presente una sezione "Ricerca Artista"       
 -Verranno inserite tutte le canzoni di quell'artista       
 
