@@ -1,5 +1,5 @@
 ### 17 \ 12 \2019         
-Oggi è il giorno in cui l'azienda NoSnitch incontra per la prima volta l'azienda TBT Music, interessata a commissionarci un software da realizzare. I presenti al colloquio sono: Masino, Guidetti, Rega, Giovara per l'azienda NoSnitch; Barberio, Tosetti e Cilurzo per l'azienda TBT Music.
+Oggi è il giorno in cui l'azienda NoSnitch incontra per la prima volta l'azienda TBT Spa, interessata a commissionarci un software da realizzare. I presenti al colloquio sono: Masino, Guidetti, Rega, Giovara per l'azienda NoSnitch; Barberio, Tosetti e Cilurzo per l'azienda TBT Spa.
 Questo primo colloquio è stato svolto per conoscere meglio entrambe le aziende e trovare un'intesa sul progetto da realizzare.
 
 Azienda: **Mi parli della vostra azienda**          
