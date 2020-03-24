@@ -11,7 +11,7 @@ Azienda: **Si descriva in 3 parole**
 Clienti: Ambiziosi, Onesti, Chiari.
 
 
-### 19 \ 12 \2019         
+### 23 \ 12 \2019         
 Azienda: **Che tipo di Software intende realizzare (WebServer, Database, ...)?**            
 
 Clienti: L'idea sarebbe quella di realizzare un database.
@@ -25,11 +25,11 @@ Azienda: **Quali sono i principali vincoli da rispettare(Costi e Tempistiche)?**
 Clienti: Non vorremmo andare oltre i 7000€ compresi imprevisti e vorremmo fosse realizzato in massimo 4 mesi.
 
 ### ?? \ ??\2020  
-**Clienti: Avete riscontrato alcuni problemi nella organizzazione del progetto?**      
+     
 
 Work in progress...
 
-**Clienti: In caso di costi aggiuntivi, come risolveremo questo problema?**      
+
 Work in progress...
 
 
