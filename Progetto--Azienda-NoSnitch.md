@@ -88,7 +88,11 @@ Dal costo della manodopera di tutti e quattro i membri per il tempo prestabilito
 
 # Procedure di verifica dell'avanzamento dei lavori
 1. Proposta dell'azienda TBT MUSIC
-
+2. Definizione richiesta cliente
+3. Firma contratto
+4. HLD Doc
+5. Definizione test di sistema
+6. Selezione del team
 
 
 
