@@ -8,10 +8,13 @@ Dovrà essere fornita una documentazione completa di tutte le funzionalita' (Use
 Il sistema dovrà essere semplice da aggiornare con nuove canzoni e artisti. E' importante che il sistema sia molto affidabile.
 
 # Obiettivi
-Creazione di un database.
-* Il cliente dopo aver scaricato l'applicazione deve scegliere le canzoni preferite in modo da filtrare le canzoni per gerere.
-* L' interfaccia deve essere semplice da utilizzare.
-* Dovremo realizzare il progetto senza sforare il budget e nei tempi prestabiliti.
+**Ricerca Canzone:**
+Sarà presente una sezione "Ricerca Canzone"
+Verranno inserite tutte le canzoni con quel titolo
+
+**Ricerca Artista:**
+Sarà presente una sezione "Ricerca Artista"
+Verranno inserite tutte le canzoni di quell'artista
 
 
 # Attori Principali
