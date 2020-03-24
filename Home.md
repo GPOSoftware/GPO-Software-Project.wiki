@@ -13,7 +13,7 @@ Lo SnitchTeam nasce nell'Istituto G.Peano di Torino (TO) nell'ottobre del 2019. 
 
 
 Il progetto proposto avrà i seguenti attori:
-* **Azienda Cliente** ---> _**TBT MUSIC**_ Composta da: _Barberio, Tosetti,Tutino_
+* **Azienda Cliente** ---> _**TBT Spa**_ Composta da: _Barberio, Tosetti,Tutino_
 * **Azienda Software** ---> _Azienda_ **NoSnitch**
 * **Utenti** ---> _Persone che cercano canzoni e artisti_
 * **Autori Documentazione** ---> _TUTTI i componenti della azienda SoftWare_
@@ -22,7 +22,7 @@ Il progetto proposto avrà i seguenti attori:
 
 ***
 
-L'azienda discografica  **TBT MUSIC** ha contattato la nostra attuale ed efficiente azienda **NoSnitch**.
+L'azienda discografica  **TBT Spa** ha contattato la nostra attuale ed efficiente azienda **NoSnitch**.
 L'azienda si assume il compito di realizzare un’applicazione per i clienti, in grado di ricercare i testi delle canzoni di diversi artisti. Tutte le informazioni dovranno essere memorizzate in un DataBase e il server risponderà se le informazioni ricercate sono presenti. 
 
 
