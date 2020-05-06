@@ -57,7 +57,7 @@ In totale saranno disponibili 4 persone, ogni persona (Giovara, Rega e la coppia
 ![sas](https://user-images.githubusercontent.com/56298455/77414381-33006100-6dc1-11ea-9be3-d60e3cfa89dd.PNG)
 
 # Piano logico temporale
-![WhatsApp Image 2020-03-24 at 12 12 33](https://user-images.githubusercontent.com/56298455/77419570-f3d60e00-6dc8-11ea-8978-18b388ca6328.jpeg)
+![77419570-f3d60e00-6dc8-11ea-8978-18b388ca6328](https://user-images.githubusercontent.com/56298455/81228929-45400280-8fef-11ea-9cbc-130ab5cb802c.jpeg)
 
 # Analisi dei rischi
 Durante l'avanzamento dei lavori potremmo riscontrare diversi problemi:
