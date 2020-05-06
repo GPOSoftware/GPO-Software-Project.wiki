@@ -2,21 +2,26 @@
 L'azienda discografica e di programmazione  **TBT Spa**: ha contattato l’azienda **NoSnitch** per realizzare un’applicazione per i clienti in grado di ricercare i testi delle canzoni di diversi artisti. Tutte le informazioni dovranno essere memorizzate in un DataBase e il server risponderà se le informazioni ricercate sono presenti ed elencherà i testi degli artisti presenti. 
 
 # Risultati Attesi
-Dato che non esiste alcuna applicazione in grado di ricercare i testi delle canzoni di diversi artisti, abbiamo deciso di accettare il progetto di TBT Spa.      
+Il progetto dovrà essere in grado di ricercare i testi delle canzoni tramite alcuni parametri ad esempio L'autore o il titolo.      
 Il sistema dovrà essere semplice da aggiornare con nuove canzoni e artisti, deve essere intuitivo da usare. E' importante che il sistema sia molto affidabile.       
-Dovrà essere fornita una documentazione completa di tutte le funzionalita' (User Manual, Admin Manual, e il manuale per l'assistente di volo). Le istruzioni dovranno comprendere le modalita' di ricerca.      
+Dovrà essere fornita una documentazione completa di tutte le funzionalita' (Esempio: ricerca in base a ...).    
 Il sistema dovrà essere semplice da aggiornare con nuove canzoni e artisti. E' importante che il sistema sia molto affidabile.
 
 # Obiettivi    
 Sarà presente un interfaccia dove si troveranno due ricerche:   
-**Ricerca Canzone:**    
--Sarà presente una sezione "Ricerca Canzone"  
--Verranno inserite tutte le canzoni con quel titolo      
+**Ricerca tramite titolo:**    
+-Sarà presente una sezione "Ricerca Titolo"  
+-Verranno inserite tutte le canzoni con quel titolo.     
   
 **Ricerca Artista:**     
 -Sarà presente una sezione "Ricerca Artista"       
--Verranno inserite tutte le canzoni di quell'artista       
+-Verranno inserite tutte le canzoni di quell'artista.      
 
+**Ricerca Genere:**
+-Sarà presente una sezione "Ricerca Genere"       
+-Verranno inserite tutte le canzoni di quel genere.
+
+Dopo che verranno fuori le canzoni ricercate basterà cliccarci sopra per risalirne al testo.
 
 # Attori Principali
 
