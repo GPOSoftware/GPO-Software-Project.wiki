@@ -17,7 +17,7 @@ Sarà presente un interfaccia dove si troverà una barra di ricerca dove sarà p
 -Sarà presente una sezione "Ricerca Artista"       
 -Verranno inserite tutte le canzoni di quell'artista.      
 
-**Ricerca Genere:**
+**Ricerca Genere:**     
 -Sarà presente una sezione "Ricerca Genere"       
 -Verranno inserite tutte le canzoni di quel genere.
 
