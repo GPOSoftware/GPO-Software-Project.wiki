@@ -3,9 +3,10 @@ Il nostro team, per la realizzazione del nostro progetto abbiamo deciso di crear
 ## Specifiche
 ### Specifiche cliente:
 * Semplice interfaccia grafica;
-* Simbolo dell'azienda in alto a sinistra
-* Barra di ricerca per le canzoni 
-* Pulsante per la ricerca
+* L’utente avra’ un area testo in cui inserire il il titolo della canzone;
+* Un bottone per ricercare la canzone;
+* Un bottone per tornare indietro;
+* Logo dell'azienda in alto a sinistra;
 ### Specifiche server:
 * Sviluppato con linguaggio di programmazione Java;
 * Database sempre aggiornato;
